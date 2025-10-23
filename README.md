@@ -8,7 +8,7 @@ I’ve built hands-on projects in "retail analytics, loan data analysis, and e-c
 
 💡 **What I enjoy most:** finding patterns in messy datasets, designing clean visualisations, and explaining data in a way anyone can understand.  
 
-🌱 **Currently learning:** Cloud Computing, Python's libraries & Advanced Power BI  
+🌱 **Currently learning:** Cloud Computing, & Advanced Power BI  
 📈 **Goal:** To grow as a Data Analyst and contribute to data-driven decision-making in the business world. 
 
 > “Every dataset hides a story — I love being the one to uncover it.”
